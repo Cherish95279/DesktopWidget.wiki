@@ -1,33 +1,15 @@
-## DesktopWidget Wiki
+#### DesktopWidget Wiki
 
-### English
-
-- [Home](Home)
-- [Getting Started](Getting-Started)
-- [Features](Features)
-- [Settings Guide](Settings-Guide)
-- [Themes](Themes)
-- [Theme Development](Theme-Development)
-- [Weather Services](Weather-Services)
-- [Pro Features](Pro-Features)
-- [Privacy & Data](Privacy-%26-Data)
-- [Development Setup](Development-Setup)
-- [Build & Release](Build-%26-Release)
-- [FAQ](FAQ)
-- [Troubleshooting](Troubleshooting)
-
-### 简体中文
-
-- [首页](首页)
-- [入门指南](入门指南)
-- [功能介绍](功能介绍)
-- [设置指南](设置指南)
-- [主题](主题)
-- [主题开发](主题开发)
-- [天气服务](天气服务)
-- [Pro 功能](Pro-功能)
-- [隐私与数据](隐私与数据)
-- [开发环境](开发环境)
-- [构建与发布](构建与发布)
-- [常见问题](常见问题)
-- [故障排除](故障排除)
+- [Home](Home) | [首页](首页)
+- [Getting Started](Getting-Started) | [入门指南](入门指南)
+- [Features](Features) | [功能介绍](功能介绍)
+- [Settings Guide](Settings-Guide) | [设置指南](设置指南)
+- [Themes](Themes) | [主题](主题)
+- [Theme Development](Theme-Development) | [主题开发](主题开发)
+- [Weather Services](Weather-Services) | [天气服务](天气服务)
+- [Pro Features](Pro-Features) | [Pro 功能](Pro-功能)
+- [Privacy & Data](Privacy-%26-Data) | [隐私与数据](隐私与数据)
+- [Development Setup](Development-Setup) | [开发环境](开发环境)
+- [Build & Release](Build-%26-Release) | [构建与发布](构建与发布)
+- [FAQ](FAQ) | [常见问题](常见问题)
+- [Troubleshooting](Troubleshooting) | [故障排除](故障排除)
