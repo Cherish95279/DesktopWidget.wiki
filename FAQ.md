@@ -2,84 +2,126 @@
 
 ### Is DesktopWidget free?
 
-DesktopWidget is free to download and use. Basic features are available for free, while optional Pro features are available through a one-time purchase. There is no subscription.
+Yes. DesktopWidget is free to download and use.
 
-### Which versions of Windows are supported?
+DesktopWidget also provides optional Pro features through a one-time purchase. There is no subscription.
 
-DesktopWidget supports Windows 10 and Windows 11 on x64 systems.
+### Does DesktopWidget require an account?
 
-### Does DesktopWidget require an internet connection?
+No. An account is not required to use the basic features of DesktopWidget.
 
-No. Basic desktop features such as the clock, system monitoring, and local information can work without an internet connection.
+### How do I change the language?
 
-Internet access is required for features such as weather services, remote announcements, update checks, and anonymous statistics.
+Open **Settings → General Settings → Language** and select your preferred language.
 
-### Which weather services are supported?
+### How do I change the information displayed by the widget?
 
-DesktopWidget currently supports:
+Open **Settings → Display Items**.
 
-* Amap Weather
-* Open-Meteo
-* QWeather
-* Weather API
-* Custom weather APIs
+You can configure the available information slots and choose what each slot displays.
 
-Open-Meteo can be used without an API key.
+### How do I move the widget?
+
+DesktopWidget supports configurable widget positioning.
+
+The available behavior depends on the selected window mode and current settings.
+
+### How do I change the theme?
+
+Open **Settings → Theme** and select a theme from the available theme list.
+
+You can also import supported custom themes.
 
 ### Can I create my own theme?
 
 Yes. DesktopWidget supports custom themes.
 
-See **Themes** for basic theme usage and **Theme Development** for the complete technical specifications.
+See **Theme Development** for information about the theme format and development requirements.
 
-### Can I import themes created by other users?
+### Why can't I delete a theme?
 
-Yes. Custom themes can be imported through the Theme settings using ZIP packages.
+Built-in themes cannot be deleted.
 
-The package must contain the required theme files and follow the supported structure.
+Only themes imported by the user can be removed.
 
-### Why does my imported theme not appear?
+### Why is weather information not displayed?
 
 Check the following:
 
-* The ZIP package is valid.
-* Required files are present.
-* File names are correct.
-* PNG files use the required format.
-* The theme package follows the supported directory structure.
+1. Your network connection.
+2. The selected weather service.
+3. The API Key, if required.
+4. The selected weather location.
+5. The weather refresh interval.
 
-If the theme still cannot be imported, check the application's error message and refer to the Theme Development Guide.
+You can also try another supported weather service.
 
-### Will importing a theme overwrite an existing theme?
+See **Weather Services** for more information.
 
-No. If an imported theme has the same name as an existing theme, DesktopWidget automatically adds a suffix such as `_2` or `_3`.
+### Can I use weather features without an API Key?
 
-### Does DesktopWidget collect personal information?
+Yes.
 
-DesktopWidget does not require an account and does not collect personal files, passwords, or precise location information.
+Open-Meteo does not require an API Key.
 
-Limited anonymous technical and usage statistics may be collected to improve stability and compatibility.
+Other weather services may require their own API credentials.
 
-See the project's `PRIVACY.md` for details.
+### Why is some system information unavailable?
 
-### How can I report a bug?
+Some information depends on local Windows system data or hardware support.
 
-Please open an issue in the GitHub repository and provide:
+Make sure the corresponding information item is correctly configured under **Settings → Display Items**.
 
-* DesktopWidget version
-* Windows version
-* A description of the problem
-* Steps to reproduce the problem
-* Relevant screenshots or error messages
+### How do I enable Windows startup?
 
-### Where can I request a feature?
+Open **Settings → General Settings** and enable **Start with Windows**.
 
-Feature requests can be submitted through GitHub Issues or Discussions.
+Windows may also control whether DesktopWidget is allowed to start automatically.
 
-### Where can I find the latest version?
+### How do I check for updates?
 
-The latest releases are available through GitHub Releases and the Microsoft Store.
+Open **Settings → Check for Updates** and use the available update channel.
 
-### Where can I find technical documentation?
+Depending on the installed version, DesktopWidget may provide GitHub, Gitee, or Microsoft Store updates.
 
-Technical documentation is available in the project's `docs` directory and the DesktopWidget Wiki.
+### Why can't I change the update channel?
+
+Microsoft Store installations use the Microsoft Store update channel automatically.
+
+### How does Pro work?
+
+Pro uses a **one-time purchase** model.
+
+There is no recurring subscription.
+
+The Pro feature set may change as DesktopWidget continues to develop.
+
+### I purchased Pro, but Pro features are unavailable. What should I do?
+
+First:
+
+1. Make sure the purchase was completed successfully.
+2. Make sure you are using the account associated with the purchase.
+3. Restart DesktopWidget.
+4. Check the purchase status on the corresponding platform.
+5. Make sure DesktopWidget is up to date.
+
+For Microsoft Store purchases, check your Microsoft Store account and purchase history.
+
+### Does DesktopWidget collect personal data?
+
+DesktopWidget is designed to minimize personal data collection.
+
+Some features communicate with third-party services, such as weather providers, update services, and anonymous statistics services.
+
+See **Privacy & Data** for more information.
+
+### Where can I report a problem?
+
+You can report problems through GitHub Issues.
+
+Before creating a new Issue, check **Troubleshooting** and search existing Issues for similar reports.
+
+When reporting a problem, include the DesktopWidget version, Windows version, reproduction steps, and relevant error information.
+
+Do not include passwords, API Keys, payment information, or other sensitive data.
