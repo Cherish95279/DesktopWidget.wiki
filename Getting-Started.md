@@ -1,6 +1,3 @@
-# Getting Started
-
-# Getting Started
 
 This guide helps new users install, launch, and configure DesktopWidget for the first time.
 
