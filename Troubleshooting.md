@@ -1,114 +1,135 @@
 ## Troubleshooting
 
-This page provides solutions to common problems that may occur when using DesktopWidget.
+This page provides solutions to common problems that may occur while using DesktopWidget.
 
-### DesktopWidget does not start
+### DesktopWidget Does Not Start
 
-Try the following:
+If DesktopWidget does not start:
+
+1. Make sure you are using a supported version of Windows.
+2. Try starting the application again.
+3. Check whether another DesktopWidget process is already running.
+4. Restart Windows and try again.
+5. If the problem continues, check for error messages and report the problem through GitHub Issues.
+
+### Weather Information Is Not Displayed
+
+If weather information is missing or cannot be updated:
+
+1. Check your network connection.
+2. Open **Settings → Weather Settings**.
+3. Check the selected weather service.
+4. Verify the API Key if the selected service requires one.
+5. Check the selected weather location.
+6. Check the weather refresh interval.
+7. Try another supported weather service.
+
+For more information, see **Weather Services**.
+
+### API Key Problems
+
+If a weather service reports an API Key error:
+
+* Make sure the key is entered correctly.
+* Check whether the key is still valid.
+* Check whether the selected service requires additional configuration.
+* Verify that the configured host or API URL is correct when applicable.
+
+Do not post API Keys in public Issues or Discussions.
+
+### Theme Cannot Be Loaded
+
+If a theme does not load correctly:
+
+1. Make sure the theme package is valid.
+2. Try importing the theme again.
+3. Check whether the theme was created according to the current theme specification.
+4. Try switching to a built-in theme.
+
+For custom theme development, see **Theme Development**.
+
+### Theme Cannot Be Deleted
+
+Built-in themes cannot be deleted.
+
+Only themes imported by the user can be removed.
+
+### Display Information Is Missing
+
+If a configured information item does not appear:
+
+1. Open **Settings → Display Items**.
+2. Check whether the item has been assigned to the desired slot.
+3. Check whether the corresponding system or network information is available.
+4. Restart DesktopWidget if the displayed information does not update normally.
+
+### Taskbar Information Is Not Displayed
+
+If taskbar information is unavailable:
+
+1. Open **Settings → Display Items**.
+2. Check the taskbar information setting.
+3. Make sure the selected item is not set to **Do not display**.
+4. Restart DesktopWidget and check again.
+
+### Windows Startup Does Not Work
+
+If DesktopWidget does not start with Windows:
+
+1. Open **Settings → General Settings**.
+2. Check **Start with Windows**.
+3. Open Windows startup settings and make sure DesktopWidget is allowed to start.
+4. Restart Windows and test again.
+
+Windows may disable startup applications independently of DesktopWidget.
+
+### Update Check Fails
+
+If DesktopWidget cannot check for updates:
+
+1. Check your network connection.
+2. Open **Settings → Check for Updates**.
+3. Check the selected update channel.
+4. Try another available update channel when supported.
+5. Make sure your installed version is not outdated.
+
+Microsoft Store installations use the Microsoft Store update channel.
+
+### Pro Features Are Not Available
+
+If Pro features are unavailable after purchase:
+
+1. Make sure the purchase was completed successfully.
+2. Make sure you are using the account associated with the purchase.
+3. Restart DesktopWidget.
+4. Check the purchase status through the corresponding distribution platform.
+5. Make sure DesktopWidget is up to date.
+
+For Microsoft Store purchases, verify the purchase and account status in Microsoft Store.
+
+### DesktopWidget Behaves Abnormally
+
+If the application behaves unexpectedly:
 
 1. Restart DesktopWidget.
-2. Restart Windows.
-3. Make sure you are using a supported version of Windows.
-4. If the problem continues, reinstall the latest version.
+2. Restart Windows if necessary.
+3. Check whether the problem can be reproduced consistently.
+4. Check whether the problem is related to a specific setting, theme, or external service.
+5. Update DesktopWidget to the latest version.
 
-If you installed DesktopWidget from the Microsoft Store, make sure the Store installation has completed successfully.
+### Reporting a Problem
 
-### The widget does not display correctly
+If none of the solutions above resolve the problem, report it through GitHub Issues.
 
-If the widget appears incorrectly, try:
-
-1. Restarting DesktopWidget.
-2. Checking the display scaling settings in Windows.
-3. Checking the selected theme.
-4. Switching to the default theme.
-5. Checking the widget layout settings.
-
-If the problem only occurs with a custom theme, verify that the theme files and image dimensions follow the Theme Development Guide.
-
-### A custom theme cannot be imported
-
-Check the following:
-
-* The file is a valid ZIP archive.
-* `bg.png` and `face.png` are present.
-* File names are spelled correctly.
-* PNG files use the required format.
-* The directory structure is supported.
-
-For detailed theme requirements, see **Theme Development**.
-
-### Weather information is unavailable
-
-If weather information cannot be loaded:
-
-1. Check your internet connection.
-2. Check the selected weather provider.
-3. Check the API key if the selected provider requires one.
-4. Check the configured city or location.
-5. Try another supported weather provider.
-
-Open-Meteo can be used without an API key.
-
-### System monitoring information is incorrect
-
-If CPU, GPU, memory, or network information appears incorrect:
-
-1. Restart DesktopWidget.
-2. Make sure Windows is functioning normally.
-3. Check whether the problem affects only one monitoring item.
-4. Update Windows and relevant hardware drivers if necessary.
-
-Different hardware and Windows configurations may affect the information reported by monitoring components.
-
-### DesktopWidget does not start automatically with Windows
-
-Check the **Windows startup** setting in DesktopWidget.
-
-If startup is enabled but the application still does not start automatically:
-
-1. Restart Windows.
-2. Check Windows startup settings.
-3. Disable and re-enable DesktopWidget startup.
-4. Reinstall the application if necessary.
-
-### Automatic updates do not work
-
-If DesktopWidget does not detect an update:
-
-1. Check your internet connection.
-2. Restart DesktopWidget.
-3. Check whether a newer version has actually been released.
-4. Try checking for updates again later.
-
-Updates may take some time to become available through distribution platforms.
-
-### Pro features are not available after purchase
-
-If you have purchased Pro features but they are not available:
-
-1. Make sure you are using the same account associated with the purchase.
-2. Restart DesktopWidget.
-3. Check your Microsoft Store account and purchase status.
-4. Make sure you are using the latest version.
-
-If the problem persists, contact the project maintainer and provide the relevant purchase information without sharing passwords or other sensitive information.
-
-### Where should I report a problem?
-
-If none of the solutions above resolve the problem, create an Issue in the DesktopWidget GitHub repository.
-
-Please include:
+When reporting a problem, provide:
 
 * DesktopWidget version
 * Windows version
-* Problem description
-* Steps to reproduce
-* Screenshots or error messages when available
+* Description of the problem
+* Steps to reproduce the problem
+* Relevant error messages
+* Screenshots when useful
 
-Do not include passwords, API keys, personal files, or other sensitive information.
+Do not include passwords, API Keys, payment information, or other sensitive data.
 
-### Before reporting a problem
-
-Before opening an Issue, make sure you are using the latest available version and check the FAQ and relevant Wiki pages.
-
-Providing clear reproduction steps makes it easier to identify and resolve the problem.
+Before creating a new Issue, search existing Issues to avoid duplicate reports.
