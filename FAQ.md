@@ -2,7 +2,7 @@
 
 ### Is DesktopWidget free?
 
-Yes. DesktopWidget is a free and open-source Windows desktop widget application released under the MIT License.
+DesktopWidget is free to download and use. Basic features are available for free, while optional Pro features are available through a one-time purchase. There is no subscription.
 
 ### Which versions of Windows are supported?
 
